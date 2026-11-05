@@ -393,7 +393,7 @@ Reloading `spokenword-audio-broadcast` kills in-progress scheduled ffmpeg.
 
 ```bash
 ssh app
-export PATH="$HOME/bin:$HOME/.nvm/versions/node/v24.19.0/bin:$PATH"
+export PATH="$HOME/bin:$HOME/.nvm/versions/node/v24.22.1/bin:$PATH"
 
 # View processes
 pm2 list
