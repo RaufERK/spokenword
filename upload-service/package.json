@@ -22,5 +22,8 @@
     "@types/node": "^20.19.1",
     "tsx": "^4.20.6",
     "typescript": "^5"
+  },
+  "overrides": {
+    "semver": "7.8.6"
   }
 }
