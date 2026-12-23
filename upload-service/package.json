@@ -9,7 +9,7 @@
     "dev": "tsx watch index.ts"
   },
   "dependencies": {
-    "bullmq": "^5.76.2",
+    "bullmq": "^6.9.1",
     "busboy": "^1.6.0",
     "cors": "^2.8.5",
     "express": "^4.22.3",
